@@ -1,0 +1,10 @@
+﻿using Foundation;
+
+namespace EJERCICIO8_3196324
+{
+    [Register("AppDelegate")]
+    public class AppDelegate : MauiUIApplicationDelegate
+    {
+        protected override MauiApp CreateMauiApp() => MauiProgram.CreateMauiApp();
+    }
+}
